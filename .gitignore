@@ -1,0 +1,16 @@
+# 環境設定ファイル
+.env
+
+# IDEファイル
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+
+# ログファイル
+*.log
+
